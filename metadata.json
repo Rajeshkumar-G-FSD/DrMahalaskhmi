@@ -1,0 +1,6 @@
+{
+  "name": "Mahalakshmi Hospital",
+  "description": "Compassionate Precision in Healthcare - Specialized Gynaecology, Maternity, and Wellness services in Erode, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

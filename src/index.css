@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-primary-teal: #00696b;
+  --color-primary-bright: #00ced1;
+  --color-secondary-charcoal: #1b1c1c;
+  --color-mint-soft: #e0f7f6;
+  --color-neutral-slate: #3b4949;
+  --color-cream-bg: #fbf9f8;
+}
+
+/* Custom organic bezier curves that mimic the hospital logo and wellness layout */
+.organic-shape {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.organic-shape-reverse {
+  border-radius: 40% 60% 70% 30% / 50% 60% 40% 50%;
+}
+
+/* Elegant glassmorphic backdrop panels */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 206, 209, 0.12);
+}
+
+.glass-panel-dark {
+  background: rgba(27, 28, 28, 0.85);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 206, 209, 0.15);
+}
+
+/* Key pulse rings */
+@keyframes soft-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.55;
+  }
+}
+
+.animate-soft-pulse {
+  animation: soft-pulse 6s infinite ease-in-out;
+}
+
+/* Hidden scrollbar utilities */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
